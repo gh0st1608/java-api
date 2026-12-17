@@ -1,0 +1,12 @@
+# Configuración del DevOps Framework. El resto lo aportan sus defaults.
+version: "1.0"
+project:
+  name: java-api
+  type: backend
+runtime:
+  language: java
+packageManager:
+  name: maven
+ci:
+  tests:
+    integration: { enabled: true, required: true }

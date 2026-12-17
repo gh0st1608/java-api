@@ -1,0 +1,5 @@
+target/
+coverage/
+*.log
+.env
+.env.*
